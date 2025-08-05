@@ -1,0 +1,10 @@
+C:\Users\Kevin Prada\source\repos\CALCULADORA2_CS\obj\Debug\CALCULADORA2_CS.csproj.AssemblyReference.cache
+C:\Users\Kevin Prada\source\repos\CALCULADORA2_CS\obj\Debug\CALCULADORA2_CS.BASE.resources
+C:\Users\Kevin Prada\source\repos\CALCULADORA2_CS\obj\Debug\CALCULADORA2_CS.Properties.Resources.resources
+C:\Users\Kevin Prada\source\repos\CALCULADORA2_CS\obj\Debug\CALCULADORA2_CS.csproj.GenerateResource.cache
+C:\Users\Kevin Prada\source\repos\CALCULADORA2_CS\obj\Debug\CALCULADORA2_CS.csproj.CoreCompileInputs.cache
+C:\Users\Kevin Prada\source\repos\CALCULADORA2_CS\bin\Debug\CALCULADORA2_CS.exe.config
+C:\Users\Kevin Prada\source\repos\CALCULADORA2_CS\bin\Debug\CALCULADORA2_CS.exe
+C:\Users\Kevin Prada\source\repos\CALCULADORA2_CS\bin\Debug\CALCULADORA2_CS.pdb
+C:\Users\Kevin Prada\source\repos\CALCULADORA2_CS\obj\Debug\CALCULADORA2_CS.exe
+C:\Users\Kevin Prada\source\repos\CALCULADORA2_CS\obj\Debug\CALCULADORA2_CS.pdb
